@@ -1,0 +1,26 @@
+## .NET
+bin/
+obj/
+out/
+*.user
+*.suo
+.vs/
+.idea/
+.vscode/
+
+## Build
+*.binlog
+*.log
+TestResults/
+
+## Rider / VS scratch
+*.DotSettings.user
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Env
+.env
+.env.local
+*.pfx
